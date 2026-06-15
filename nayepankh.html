@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NayePankh Foundation — Website Audit Report</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="nayepankh.css">
+</head>
+<body>
+
+<div id="progress"></div>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-brand" href="#">NayePankh · Audit 2025</a>
+  <div class="nav-links">
+    <a href="#overview">Overview</a>
+    <a href="#liked">What Works</a>
+    <a href="#improve">Improvements</a>
+    <a href="#new-sections">New Sections</a>
+    <a href="#project">Proposed Project</a>
+    <a href="#roadmap">Roadmap</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-badge">🔍 Website Audit Report</div>
+  <h1>NayePankh Foundation<br><span>UX &amp; Design Analysis</span></h1>
+  <p>An in-depth review of nayepankh.com — covering what works, what needs improvement, and a proposed front-end project to accelerate their mission.</p>
+  <div class="hero-meta">
+    <span>📅 June 2025</span>
+    <span>🌐 nayepankh.com</span>
+    <span>📍 Kanpur, India</span>
+    <span>🏛️ UP Govt. Registered NGO</span>
+  </div>
+</div>
+
+<!-- OVERVIEW SCORES -->
+<section id="overview">
+  <div class="container">
+    <div class="section-label">01 — Overview</div>
+    <h2 class="section-title">At a Glance</h2>
+    <p class="section-sub">NayePankh Foundation is a student-led NGO helping 2 lakh+ underprivileged people with food, sanitary pads, clothes, and education. Here's how their website scores across key dimensions.</p>
+
+    <div class="score-row fade-in">
+      <div class="score-card warn">
+        <div class="score-num">6/10</div>
+        <div class="score-label">Visual Design</div>
+      </div>
+      <div class="score-card bad">
+        <div class="score-num">4/10</div>
+        <div class="score-label">User Experience</div>
+      </div>
+      <div class="score-card bad">
+        <div class="score-num">3/10</div>
+        <div class="score-label">Donation Flow</div>
+      </div>
+      <div class="score-card warn">
+        <div class="score-num">5/10</div>
+        <div class="score-label">Content Structure</div>
+      </div>
+      <div class="score-card bad">
+        <div class="score-num">3/10</div>
+        <div class="score-label">Mobile Experience</div>
+      </div>
+      <div class="score-card good">
+        <div class="score-num">8/10</div>
+        <div class="score-label">Mission Clarity</div>
+      </div>
+    </div>
+
+    <!-- BEFORE / AFTER MOCKUPS -->
+    <div class="cards two fade-in">
+
+      <!-- CURRENT SITE -->
+      <div>
+        <p style="font-size:0.8rem;font-weight:600;color:var(--ink-soft);margin-bottom:0.5rem;text-transform:uppercase;letter-spacing:.05em;">📸 Current Website</p>
+        <div class="mock-wrap">
+          <div class="mock-bar">
+            <div class="dot r"></div><div class="dot y"></div><div class="dot g"></div>
+            <div class="mock-url">nayepankh.com</div>
+          </div>
+          <div class="mock-body current-site">
+            <div class="annot-layer warn">
+              <span class="annotation warn">⚠ No sticky CTA</span>
+              <div class="cs-nav">
+                <div class="cs-logo">NayePankh Foundation</div>
+                <div class="cs-nav-links">
+                  <span>Home</span><span>About</span><span>Certificates</span><span>Donate</span>
+                </div>
+              </div>
+            </div>
+            <div class="annot-layer" style="padding:0;">
+              <span class="annotation" style="position:absolute;top:8px;right:8px;z-index:2;">✗ No impact counters</span>
+              <div class="cs-hero">
+                <h2>It's that easy to bring a Smile on Their Faces</h2>
+                <p>We don't ask for much — help us with what you can</p>
+                <button class="cs-btn">Donate Now</button>
+              </div>
+            </div>
+            <div class="cs-section">
+              <div class="annot-layer ok" style="padding:0.5rem;">
+                <span class="annotation ok">✓ About text is clear</span>
+                <div class="cs-about">
+                  <div class="cs-img-placeholder">[ Photo ]</div>
+                  <div class="cs-text">
+                    <h3>Think global, Act local.</h3>
+                    <p>NayePankh Foundation is a non-governmental organisation with a strong desire to help the society and make it a better place.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="annot-layer" style="margin-top:6px;">
+                <span class="annotation">✗ "Join Us" → goes to Donate?</span>
+                <p style="font-size:0.68rem;padding:0.5rem;color:#374151;">"Join our team and make a difference..." [JOIN US button]</p>
+              </div>
+            </div>
+            <div class="annot-layer warn" style="padding:0;">
+              <span class="annotation warn">⚠ Sparse footer, no newsletter</span>
+              <div class="cs-footer">
+                <div class="cs-footer-text">contact@nayepankh.com · +91 8318500748</div>
+                <div class="cs-footer-text">Instagram · LinkedIn · YouTube</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- IMPROVED CONCEPT -->
+      <div>
+        <p style="font-size:0.8rem;font-weight:600;color:var(--sky);margin-bottom:0.5rem;text-transform:uppercase;letter-spacing:.05em;">✨ Suggested Redesign</p>
+        <div class="mock-wrap">
+          <div class="mock-bar">
+            <div class="dot r"></div><div class="dot y"></div><div class="dot g"></div>
+            <div class="mock-url">nayepankh.com · improved</div>
+          </div>
+          <div class="mock-body current-site">
+            <div class="is-nav">
+              <div class="is-logo">NayePankh</div>
+              <div class="is-nav-links">
+                <span>About</span><span>Impact</span><span>Volunteer</span><span>Internship</span>
+              </div>
+              <div class="is-donate-btn">💙 Donate</div>
+            </div>
+            <div class="is-hero">
+              <div class="is-hero-text">
+                <h2>Giving Wings to the Underprivileged</h2>
+                <p>India's largest student-led NGO — UP Govt. &amp; 80G Registered</p>
+                <div class="is-hero-btns">
+                  <div class="is-btn-primary">Donate Now</div>
+                  <div class="is-btn-secondary">Volunteer</div>
+                </div>
+              </div>
+              <div class="is-hero-stats">
+                <div class="stat-pill"><div class="n">2L+</div><div class="l">Lives Impacted</div></div>
+                <div class="stat-pill"><div class="n">80G</div><div class="l">Tax Exempt</div></div>
+                <div class="stat-pill"><div class="n">5yr</div><div class="l">In Service</div></div>
+              </div>
+            </div>
+            <div class="is-impact">
+              <div class="imp-card"><div class="emoji">🍱</div><div class="val">50K+</div><div class="lbl">Meals</div></div>
+              <div class="imp-card"><div class="emoji">📚</div><div class="val">8K+</div><div class="lbl">Students</div></div>
+              <div class="imp-card"><div class="emoji">🧴</div><div class="val">15K+</div><div class="lbl">Kits</div></div>
+              <div class="imp-card"><div class="emoji">👗</div><div class="val">25K+</div><div class="lbl">Clothes</div></div>
+            </div>
+            <div class="is-footer">
+              <div class="is-footer-col">
+                <h4>NayePankh</h4>
+                <span>About Us</span><span>Our Certificates</span><span>Press</span>
+              </div>
+              <div class="is-footer-col">
+                <h4>Get Involved</h4>
+                <span>Donate</span><span>Volunteer</span><span>Internship</span>
+              </div>
+              <div class="is-footer-col">
+                <h4>Contact</h4>
+                <span>contact@nayepankh.com</span><span>+91 8318500748</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- WHAT WE LIKED -->
+<section id="liked">
+  <div class="container">
+    <div class="section-label">02 — Strengths</div>
+    <h2 class="section-title">What We Liked</h2>
+    <p class="section-sub">The current site has genuine strengths worth preserving and building upon in any redesign.</p>
+
+    <div class="cards two fade-in">
+
+      <div class="card">
+        <div class="card-accent good"></div>
+        <div class="tag good">✓ Strength</div>
+        <div class="card-icon good">✊</div>
+        <h3>Crystal-Clear Mission Statement</h3>
+        <p>The homepage headline — "It's that easy to bring a Smile on Their Faces" — is warm, approachable, and instantly communicates the human side of the NGO. Visitors understand the purpose within seconds of landing on the page.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-accent good"></div>
+        <div class="tag good">✓ Strength</div>
+        <div class="card-icon good">📜</div>
+        <h3>Credentials Front &amp; Centre</h3>
+        <p>The "UP Govt., 80G &amp; 12A Registered NGO" badge appears prominently on the homepage. For first-time donors, this trust signal is invaluable and the foundation is smart to highlight it so early.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-accent good"></div>
+        <div class="tag good">✓ Strength</div>
+        <div class="card-icon good">🗞️</div>
+        <h3>Dedicated Newspaper Recognition Page</h3>
+        <p>Having a dedicated /newspaper-recognition page for media coverage (Pioneer, Dainik Jagran, Hindustan) is excellent social proof. Very few NGOs at this scale bother to showcase press coverage so accessibly.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-accent good"></div>
+        <div class="tag good">✓ Strength</div>
+        <div class="card-icon good">🎓</div>
+        <h3>Student-Led Identity is Compelling</h3>
+        <p>The About page clearly communicates that most volunteers are students and young people — a uniquely inspiring identity that differentiates NayePankh from corporate-backed NGOs. This story deserves more visual weight.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-accent good"></div>
+        <div class="tag good">✓ Strength</div>
+        <div class="card-icon good">📞</div>
+        <h3>Contact Information is Accessible</h3>
+        <p>Email and mobile number appear in the footer on every page, and there's a dedicated Contact Us page. Many NGO sites bury contact details — NayePankh gets this right.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-accent good"></div>
+        <div class="tag good">✓ Strength</div>
+        <div class="card-icon good">💛</div>
+        <h3>Founder Quote Adds Personality</h3>
+        <p>"If we all do something, then together there is no problem that we cannot solve!" — Prashant Shukla. This quote gives the site a human face and connects visitors emotionally to leadership. A great practice to continue.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- WHAT TO IMPROVE -->
+<section id="improve">
+  <div class="container">
+    <div class="section-label">03 — Issues Found</div>
+    <h2 class="section-title">What Can Be Improved</h2>
+    <p class="section-sub">These are the most impactful design, UX, and content issues we found — ordered from highest to lowest priority.</p>
+
+    <div class="cards fade-in">
+
+      <div class="card">
+        <div class="card-accent bad"></div>
+        <div class="tag bad">🔴 Critical</div>
+        <div class="card-icon bad">🔗</div>
+        <h3>Broken Navigation: "Join Us" Links to Donate</h3>
+        <p>On the homepage, the "JOIN US" button inside the "Join Our Team" section links directly to <strong>/donate</strong> — not a volunteer/join form. Visitors looking to volunteer are being sent to a payment page. This likely causes significant drop-off. A dedicated /volunteer or /join page with a signup form is essential.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-accent bad"></div>
+        <div class="tag bad">🔴 Critical</div>
+        <div class="card-icon bad">📊</div>
+        <h3>No Live Impact Numbers on Homepage</h3>
+        <p>The foundation has helped "over 2 lakh people" — an incredible stat — but it's buried in meta descriptions and sub-pages. The homepage lacks an animated impact counter section (meals served, students helped, clothes donated). This is the single highest-ROI addition for converting first-time visitors into donors.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-accent bad"></div>
+        <div class="tag bad">🔴 Critical</div>
+        <div class="card-icon bad">📱</div>
+        <h3>Poor Mobile Experience</h3>
+        <p>The site is built with Hostinger's Zyrosite builder with limited mobile optimization. Navigation links collapse but can be hard to tap, hero images are cropped poorly on small screens, and the donate button isn't always visible without scrolling. 70%+ of NGO traffic in India is mobile — this is a serious conversion killer.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-accent warn"></div>
+        <div class="tag warn">🟡 High Priority</div>
+        <div class="card-icon warn">💸</div>
+        <h3>Donation Page Lacks Urgency &amp; Transparency</h3>
+        <p>The /donate page has strong emotional copy but is missing: preset donation amounts (₹200, ₹500, ₹1000), a breakdown of how money is spent (e.g. "₹100 feeds 5 people"), a donation progress bar or goal tracker, and recent donor names/activity. These elements significantly increase donation conversion rates for NGOs globally.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-accent warn"></div>
+        <div class="tag warn">🟡 High Priority</div>
+        <div class="card-icon warn">🧭</div>
+        <h3>Missing Sticky Navigation with Donate CTA</h3>
+        <p>The navbar disappears on scroll. A sticky header with a persistent "Donate" button in a contrasting color (e.g., warm gold or bright blue) would keep the primary conversion action always visible. Studies show sticky CTAs can increase donations by 15–30% on NGO websites.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-accent warn"></div>
+        <div class="tag warn">🟡 High Priority</div>
+        <div class="card-icon warn">📸</div>
+        <h3>WhatsApp Screenshots Used as Hero Images</h3>
+        <p>Several images on the site appear to be WhatsApp photo exports (low resolution, with WhatsApp-style timestamps). While they're authentic, they significantly reduce perceived credibility. Investing in one professional photo shoot and using a photo gallery with captions would transform the visual feel of the site.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-accent warn"></div>
+        <div class="tag warn">🟡 High Priority</div>
+        <div class="card-icon warn">🔍</div>
+        <h3>No Search or Filterable Content</h3>
+        <p>With multiple programs (food, sanitary, education, clothes), there's no way for a donor or volunteer to filter by interest area. Someone passionate about girls' education has no easy path to relevant content — they see everything mixed together.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-accent bad"></div>
+        <div class="tag bad">🔴 Critical</div>
+        <div class="card-icon bad">🌐</div>
+        <h3>No Hindi Language Option</h3>
+        <p>NayePankh serves communities in Kanpur, Ghaziabad, and UP — where Hindi is the primary language. Having no Hindi version of the website limits reach to potential local donors, volunteers, and beneficiaries. Even a simple toggle for key pages would dramatically expand accessibility.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- COMPARISON TABLE -->
+<section>
+  <div class="container fade-in">
+    <div class="section-label">03b — Comparison</div>
+    <h2 class="section-title">Feature Comparison</h2>
+    <p class="section-sub">How the current site stacks up against best practices for NGO websites.</p>
+
+    <div style="overflow-x:auto;">
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th>Feature / Element</th>
+          <th>Current Site</th>
+          <th>Best Practice</th>
+          <th>Impact</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="aspect">Sticky Donate Button</td>
+          <td><span class="cross">✗</span> Not present</td>
+          <td>Always-visible CTA in header</td>
+          <td>+15–30% conversion</td>
+        </tr>
+        <tr>
+          <td class="aspect">Impact Counter</td>
+          <td><span class="cross">✗</span> Hidden in text</td>
+          <td>Animated homepage counters</td>
+          <td>+Trust &amp; engagement</td>
+        </tr>
+        <tr>
+          <td class="aspect">Donation Presets</td>
+          <td><span class="cross">✗</span> Free-form only</td>
+          <td>₹100 / ₹500 / ₹1000 buttons</td>
+          <td>+Avg. donation value</td>
+        </tr>
+        <tr>
+          <td class="aspect">Volunteer Signup</td>
+          <td><span class="cross">✗</span> Links to Donate</td>
+          <td>Dedicated form + confirmation</td>
+          <td>Retention &amp; community</td>
+        </tr>
+        <tr>
+          <td class="aspect">Hindi Language</td>
+          <td><span class="cross">✗</span> English only</td>
+          <td>Bilingual toggle</td>
+          <td>Wider local reach</td>
+        </tr>
+        <tr>
+          <td class="aspect">NGO Credentials</td>
+          <td><span class="tick">✓</span> 80G / 12A shown</td>
+          <td>Displayed prominently</td>
+          <td>Trust signal</td>
+        </tr>
+        <tr>
+          <td class="aspect">Mobile Optimization</td>
+          <td><span class="cross">✗</span> Partially broken</td>
+          <td>Mobile-first design</td>
+          <td>70%+ Indian traffic</td>
+        </tr>
+        <tr>
+          <td class="aspect">Photo Quality</td>
+          <td><span class="cross">✗</span> WhatsApp exports</td>
+          <td>Professional photography</td>
+          <td>Credibility &amp; emotion</td>
+        </tr>
+        <tr>
+          <td class="aspect">Press / Media Page</td>
+          <td><span class="tick">✓</span> Dedicated page</td>
+          <td>Existing — good practice</td>
+          <td>Social proof</td>
+        </tr>
+        <tr>
+          <td class="aspect">Newsletter / Updates</td>
+          <td><span class="cross">✗</span> Not present</td>
+          <td>Email capture + campaigns</td>
+          <td>Donor retention</td>
+        </tr>
+        <tr>
+          <td class="aspect">Live Chat / WhatsApp</td>
+          <td><span class="cross">✗</span> Not present</td>
+          <td>WhatsApp floating button</td>
+          <td>Instant queries resolved</td>
+        </tr>
+        <tr>
+          <td class="aspect">Internship Section</td>
+          <td><span class="cross">✗</span> External (Internshala)</td>
+          <td>In-site application form</td>
+          <td>Reduce dependency</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+  </div>
+</section>
+
+<!-- NEW SECTIONS -->
+<section id="new-sections">
+  <div class="container">
+    <div class="section-label">04 — Recommended Additions</div>
+    <h2 class="section-title">New Sections &amp; Features</h2>
+    <p class="section-sub">These additions would meaningfully expand engagement, trust, and conversions on the website.</p>
+
+    <div class="feature-grid fade-in">
+
+      <div class="feature-item">
+        <div class="fi-icon">📊</div>
+        <div>
+          <h4>Live Impact Dashboard</h4>
+          <p>Animated counters showing real-time totals: meals served, students helped, sanitary kits distributed, and clothes donated — updated monthly.</p>
+        </div>
+      </div>
+
+      <div class="feature-item">
+        <div class="fi-icon">🙌</div>
+        <div>
+          <h4>Volunteer &amp; Internship Portal</h4>
+          <p>A proper in-site signup form with role selection (Education, Food Drive, Digital, Events), reducing dependency on Internshala for talent acquisition.</p>
+        </div>
+      </div>
+
+      <div class="feature-item">
+        <div class="fi-icon">📰</div>
+        <div>
+          <h4>Stories / Blog Section</h4>
+          <p>Short-form stories about beneficiaries (with consent), volunteer experiences, and event recaps — builds emotional connection and improves SEO.</p>
+        </div>
+      </div>
+
+      <div class="feature-item">
+        <div class="fi-icon">🏅</div>
+        <div>
+          <h4>Donor Wall of Honor</h4>
+          <p>A publicly visible wall listing recent donors (with permission). Adds social proof, creates community, and nudges others to give.</p>
+        </div>
+      </div>
+
+      <div class="feature-item">
+        <div class="fi-icon">🌐</div>
+        <div>
+          <h4>Hindi Language Toggle</h4>
+          <p>A simple EN/HI toggle on the navbar that switches key pages (Home, About, Donate) to Hindi — hugely increasing reach in Uttar Pradesh and beyond.</p>
+        </div>
+      </div>
+
+      <div class="feature-item">
+        <div class="fi-icon">📅</div>
+        <div>
+          <h4>Events Calendar</h4>
+          <p>Upcoming food drives, cloth distributions, and awareness campaigns displayed in a calendar view so followers know how to participate.</p>
+        </div>
+      </div>
+
+      <div class="feature-item">
+        <div class="fi-icon">💌</div>
+        <div>
+          <h4>Email Newsletter Signup</h4>
+          <p>A simple "Stay Updated" section at the bottom of every page to capture email addresses and send monthly impact reports to donors.</p>
+        </div>
+      </div>
+
+      <div class="feature-item">
+        <div class="fi-icon">💬</div>
+        <div>
+          <h4>WhatsApp Floating Button</h4>
+          <p>A floating WhatsApp button (bottom-right) allowing visitors to instantly message the team for queries about donations, volunteering, or internships.</p>
+        </div>
+      </div>
+
+      <div class="feature-item">
+        <div class="fi-icon">🗺️</div>
+        <div>
+          <h4>Impact Map</h4>
+          <p>An interactive map of India showing cities where NayePankh has run drives — gives a visual sense of geographic reach and ambition.</p>
+        </div>
+      </div>
+
+      <div class="feature-item">
+        <div class="fi-icon">🧾</div>
+        <div>
+          <h4>Transparent Fund Usage</h4>
+          <p>A visual pie/bar chart showing how donation money is allocated: food, education, hygiene, admin. Transparency is the #1 trust-builder for NGO donors.</p>
+        </div>
+      </div>
+
+      <div class="feature-item">
+        <div class="fi-icon">⭐</div>
+        <div>
+          <h4>Volunteer Testimonials</h4>
+          <p>A rotating carousel of quotes from student volunteers — especially powerful for recruiting younger audiences who see their peers engaged.</p>
+        </div>
+      </div>
+
+      <div class="feature-item">
+        <div class="fi-icon">🤝</div>
+        <div>
+          <h4>Corporate &amp; College Partnerships</h4>
+          <p>A dedicated section for college clubs, companies, and media partners to get in touch about CSR or sponsored drives — opens B2B donation channel.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROPOSED PROJECT -->
+<section id="project">
+  <div class="container">
+    <div class="section-label">05 — Proposed Front-End Project</div>
+    <h2 class="section-title">The One Project to Build Next</h2>
+    <p class="section-sub">If NayePankh could invest in one front-end project, this is it.</p>
+
+    <div class="project-hero fade-in">
+      <h2>🌟 "Wings Dashboard" — Interactive Impact Tracker</h2>
+      <p>A single-page interactive dashboard embedded in the NayePankh website that displays live impact data, a donation goal tracker, upcoming events, and a volunteer leaderboard — all updated in real time. It becomes the emotional heart of the site.</p>
+      <div class="project-tech">
+        <span class="tech-chip">HTML5 / CSS3</span>
+        <span class="tech-chip">Vanilla JavaScript</span>
+        <span class="tech-chip">Chart.js</span>
+        <span class="tech-chip">Google Sheets API</span>
+        <span class="tech-chip">CSS Animations</span>
+        <span class="tech-chip">Responsive Design</span>
+      </div>
+    </div>
+
+    <div class="cards two fade-in">
+
+      <div class="card">
+        <div class="card-accent blue"></div>
+        <div class="tag blue">Feature 1</div>
+        <div class="card-icon blue">📈</div>
+        <h3>Animated Impact Counters</h3>
+        <p>Large, animated counters that count up on scroll — "Meals Served: 50,000+", "Students Educated: 8,000+". Updated monthly via a Google Sheet so no developer is needed to refresh numbers. The animation alone creates a dramatic "wow" moment for new visitors.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-accent blue"></div>
+        <div class="tag blue">Feature 2</div>
+        <div class="card-icon blue">🎯</div>
+        <h3>Monthly Donation Goal Tracker</h3>
+        <p>A visual progress bar showing "This Month's Goal: ₹50,000 — ₹32,400 raised (64%)". Creates urgency, encourages last-minute donations, and gives regular donors a sense of participation. Huge for end-of-month campaigns.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-accent blue"></div>
+        <div class="tag blue">Feature 3</div>
+        <div class="card-icon blue">🗺️</div>
+        <h3>India Impact Map</h3>
+        <p>An SVG map of India with highlighted states/cities where NayePankh has operated. Hover tooltips show "Kanpur: 500 meals served, 3 drives". Visualizes growth over time and makes the foundation's ambition tangible to visitors.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-accent blue"></div>
+        <div class="tag blue">Feature 4</div>
+        <div class="card-icon blue">🏆</div>
+        <h3>Volunteer Leaderboard</h3>
+        <p>A monthly leaderboard showing top contributors (hours volunteered, drives attended). With consent and photos, this gamifies volunteering and motivates student members — especially powerful on social media when members share their rank.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-accent blue"></div>
+        <div class="tag blue">Feature 5</div>
+        <div class="card-icon blue">📅</div>
+        <h3>Upcoming Events Feed</h3>
+        <p>A dynamic list of upcoming drives, camp dates, and awareness events — pulled from a Google Sheet or Airtable. Visitors can click "I'll be there" to add to calendar or sign up. Eliminates the need for repeated social media posts to share event info.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-accent blue"></div>
+        <div class="tag blue">Feature 6</div>
+        <div class="card-icon blue">💰</div>
+        <h3>Fund Allocation Visualizer</h3>
+        <p>An interactive donut chart showing what percentage of donations go to food (40%), hygiene (25%), education (25%), admin (10%). Donors can hover each slice to see exact amounts. Transparency at this level is rare among Indian NGOs and would be a major differentiator.</p>
+      </div>
+
+    </div>
+
+    <div style="background:var(--sky-light);border:1px solid var(--sky-mid);border-radius:var(--radius);padding:1.5rem;margin-top:2rem;" class="fade-in">
+      <h3 style="color:var(--sky);font-size:1rem;margin-bottom:0.5rem;">💡 Why This Project Above All Others?</h3>
+      <p style="color:var(--ink-mid);font-size:0.9rem;">NayePankh's biggest challenge isn't awareness — it's <strong>converting visitors into donors and volunteers</strong>. People who see real numbers (meals served, goals reached) give more and more often. This dashboard addresses that directly. It can be built with zero backend (using Google Sheets as a CMS), maintained by non-technical volunteers, and embedded in the existing Zyrosite page. Estimated build time: 1–2 weeks for a junior developer.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ROADMAP -->
+<section id="roadmap">
+  <div class="container">
+    <div class="section-label">06 — Implementation Plan</div>
+    <h2 class="section-title">Recommended Roadmap</h2>
+    <p class="section-sub">A practical phased plan for the NayePankh team to implement all recommendations.</p>
+
+    <div class="roadmap fade-in">
+
+      <div class="roadmap-item">
+        <div class="roadmap-dot-col">
+          <div class="roadmap-dot">1</div>
+          <div class="roadmap-line"></div>
+        </div>
+        <div class="roadmap-content">
+          <h4>Quick Wins (Week 1–2) <span class="priority-tag p1">Immediate</span></h4>
+          <p>Fix the "Join Us" button to link to a proper volunteer form (even a Google Form initially). Add a WhatsApp floating button. Make the navbar sticky with a persistent Donate CTA. These three changes alone will meaningfully improve conversion.</p>
+        </div>
+      </div>
+
+      <div class="roadmap-item">
+        <div class="roadmap-dot-col">
+          <div class="roadmap-dot p2">2</div>
+          <div class="roadmap-line"></div>
+        </div>
+        <div class="roadmap-content">
+          <h4>Wings Dashboard (Month 1) <span class="priority-tag p2">High Value</span></h4>
+          <p>Build and launch the Impact Tracker dashboard as a standalone page embedded via iframe or direct HTML in the current site. Include animated counters, donation goal bar, and fund allocation chart. Assign one volunteer to keep the Google Sheet updated monthly.</p>
+        </div>
+      </div>
+
+      <div class="roadmap-item">
+        <div class="roadmap-dot-col">
+          <div class="roadmap-dot p2">3</div>
+          <div class="roadmap-line"></div>
+        </div>
+        <div class="roadmap-content">
+          <h4>Content &amp; UX Refresh (Month 2) <span class="priority-tag p2">High Value</span></h4>
+          <p>Add donation preset amounts on the Donate page. Create a Stories/Blog section with 3–5 initial posts. Set up an email newsletter (Mailchimp free tier). Add an Events calendar. Improve photo quality with even a single day of organized photography.</p>
+        </div>
+      </div>
+
+      <div class="roadmap-item">
+        <div class="roadmap-dot-col">
+          <div class="roadmap-dot p3">4</div>
+          <div class="roadmap-line"></div>
+        </div>
+        <div class="roadmap-content">
+          <h4>Bilingual + Mobile (Month 3) <span class="priority-tag p3">Strategic</span></h4>
+          <p>Add a Hindi language toggle for the homepage, about, and donate pages. Commission a mobile-optimized redesign (or migrate to a more flexible platform). Add a Volunteer Leaderboard to recognize top contributors.</p>
+        </div>
+      </div>
+
+      <div class="roadmap-item">
+        <div class="roadmap-dot-col">
+          <div class="roadmap-dot p3">5</div>
+        </div>
+        <div class="roadmap-content">
+          <h4>Full Revamp + Impact Map (Quarter 2) <span class="priority-tag p3">Long Term</span></h4>
+          <p>Build an in-house internship/volunteer portal (replacing Internshala dependency). Launch the interactive India Impact Map. Add corporate partnership landing page. Consider migrating from Zyrosite to a custom React or WordPress site for full control.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CLOSING -->
+<div class="closing">
+  <h2>NayePankh is Doing Remarkable Work</h2>
+  <p>The foundation, mission, community, and credentials are all there. With focused investment in digital presence — particularly the Wings Dashboard and a few UX fixes — NayePankh can meaningfully multiply both donations and volunteer reach.</p>
+  <p style="margin-top:1rem;font-size:0.85rem;opacity:0.5;">Report prepared June 2025 · nayepankh.com</p>
+</div>
+<script src="naepankh.js"></script>
+</body>
+</html>
